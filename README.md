@@ -3,4 +3,5 @@
 
 ## Contributors
 - Bengai Kinyake Bernice
-- Edited on GitHub
+
+  Edited on GitHub
