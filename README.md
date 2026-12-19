@@ -1,2 +1,5 @@
-# BENGAI-KINYAKE-BERNICE-GitHub-CA
-Introduction to GitHub.
+# INTRODUCTION TO GITHUB
+    This repository was created for my GitHub CA.
+
+## Contributors
+- Bengai Kinyake Bernice
